@@ -1,0 +1,46 @@
+.column {
+  background: #ebecf0;
+  border-radius: var(--radius);
+  padding: 8px;
+  width: 272px;
+  min-width: 272px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: background 0.15s;
+}
+
+.column.drag-over {
+  background: var(--drag-over);
+  outline: 2px dashed var(--drag-over-border);
+  outline-offset: -2px;
+}
+
+.column-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 4px 2px;
+}
+
+.column-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.column-count {
+  font-size: 12px;
+  color: var(--text-muted);
+  background: rgba(9, 30, 66, 0.1);
+  border-radius: 2em;
+  padding: 1px 7px;
+}
+
+.column-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 4px;
+  flex: 1;
+}

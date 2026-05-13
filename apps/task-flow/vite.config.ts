@@ -117,5 +117,8 @@ export default defineConfig({
       typeCheck: true,
     },
   },
+  server: {
+    port: 3010,
+  },
   plugins: [react(), babel({ presets: [reactCompilerPreset()] })],
 });

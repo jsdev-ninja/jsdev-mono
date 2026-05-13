@@ -1,0 +1,122 @@
+.sidebar {
+  width: 220px;
+  flex-shrink: 0;
+  background: #0041a3;
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.sidebar-header {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  padding: 16px 14px 8px;
+}
+
+.sidebar-list {
+  list-style: none;
+  margin: 0;
+  padding: 0 8px;
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: 3px;
+  margin-bottom: 2px;
+}
+
+.sidebar-item.active {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.sidebar-name {
+  flex: 1;
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 14px;
+  text-align: left;
+  padding: 7px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.sidebar-name:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-rename-input {
+  flex: 1;
+  background: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 5px 8px;
+  font-size: 14px;
+  color: var(--text);
+  outline: none;
+}
+
+.sidebar-delete {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 3px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.sidebar-delete:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-delete:focus-visible {
+  opacity: 1;
+  outline: 2px solid #fff;
+  outline-offset: 1px;
+}
+
+.sidebar-new-btn {
+  margin: 8px;
+  background: none;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  padding: 7px 10px;
+  border-radius: 3px;
+  text-align: left;
+}
+
+.sidebar-new-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.sidebar-create {
+  padding: 8px;
+}
+
+.sidebar-create-input {
+  width: 100%;
+  background: #fff;
+  border: none;
+  border-radius: 3px;
+  padding: 7px 8px;
+  font-size: 14px;
+  color: var(--text);
+  outline: none;
+  box-sizing: border-box;
+}
